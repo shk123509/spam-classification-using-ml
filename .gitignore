@@ -1,0 +1,25 @@
+# Ignore dataset
+spam.csv
+
+# Ignore model & vectorizer files
+*.pkl
+*.joblib
+model.pkl
+vectorizer.pkl
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment folders
+env/
+venv/
+*.env
